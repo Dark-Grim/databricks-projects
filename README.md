@@ -1,2 +1,7 @@
-# databricks-projects
-End-to-end Databricks projects demonstrating data ingestion, transformation, and analytics using PySpark, Delta Lake and, modern Lakehouse architecture. 
+# Databricks Projects
+
+This repository contains end-to-end Databricks projects covering:
+- Data ingestion
+- ETL pipelines
+- Delta Lake
+- Lakehouse architecture
