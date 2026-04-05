@@ -1,0 +1,11 @@
+customer_id,name,email,city,country,last_updated
+1,John Smith,john.smith@gmail.com,Nagpur,India,2024-01-01
+2,Alice Brown,alice.brown@yahoo.com,Mumbai,India,2024-01-01
+3,Bob Martin,bob.martin@gmail.com,Pune,India,2024-01-01
+4,David Lee,david.lee@gmail.com,Bangalore,India,2024-01-01
+5,Eva Green,eva.green@gmail.com,Hyderabad,India,2024-01-01
+6,Michael Scott,michael@dundermifflin.com,Delhi,India,2024-01-01
+7,Pam Beesly,pam@dundermifflin.com,Delhi,India,2024-01-01
+8,Jim Halpert,jim@dundermifflin.com,Delhi,India,2024-01-01
+9,Dwight Schrute,dwight@dundermifflin.com,Delhi,India,2024-01-01
+10,Stanley Hudson,stanley@dundermifflin.com,Mumbai,India,2024-01-01
